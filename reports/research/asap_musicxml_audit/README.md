@@ -36,3 +36,17 @@ existing embedding bundles and the 9,175 completed feature rows.
 
 No embedding outputs were changed, so the HPC embedding inventory was not
 regenerated.
+
+## Implemented follow-up
+
+`correspondence_pilot.json` records a second upstream-only 81-sample pilot using
+supported music21 9.9.2 and the new tie-aware, unique XML-window verifier. There
+are 78 samples without exact matches and 3 Barcarolle validation/export errors;
+no substitutions are approved. This does not resolve the nine live HPC gaps.
+
+The implementation now provides a resumable prepared-cache correspondence audit
+and separate feature extraction for uniquely verified windows. See
+[`docs/corpus_coverage_and_correspondence.md`](../../../docs/corpus_coverage_and_correspondence.md)
+for the proof requirements, commands and remaining limitations. The coverage
+report's `alignment_gaps.csv` tracks all nine pairs without treating title-based
+candidate work IDs as validated links.

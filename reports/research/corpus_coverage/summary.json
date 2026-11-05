@@ -1,0 +1,40 @@
+{
+  "scope": "selected manifests plus audited XML candidates",
+  "asset_verification": "metadata_only",
+  "work_id_count": 198,
+  "coverage_unit_count": 172,
+  "by_composer": {
+    "Bach": 62,
+    "Chopin": 34,
+    "Mozart": 76
+  },
+  "identity_status": {
+    "catalogue_movement": 135,
+    "unresolved_identity": 34,
+    "conflicting_identity": 3
+  },
+  "observed_feature_units": 35,
+  "observed_embedding_units": 35,
+  "inputs_sha256": {
+    "/Users/campshelor/repos/piano-clamp/scripts/build_corpus_coverage.py": "900fae15733a2cf4e9c7ca3a62a731bf31bd4644b7e4b25baa2172bca1a19e97",
+    "/Users/campshelor/repos/piano-clamp/src/piano_clamp/corpus_coverage.py": "fa3a0b9a6d4eb7e989123f0dd1410cdead700b356fba2af9fc73ac8751e15399",
+    "/Users/campshelor/repos/piano-clamp/src/piano_clamp/xml_expansion.py": "4cf624216fef60152987a50440232b37da7e7c4ddd630633effde78bc9d1607b",
+    "/Users/campshelor/repos/piano-clamp/reports/hpc/xml_expansion_audit/input/current_main_manifest.csv": "d6912b1d5fe12a5afb35e3c6d499f0a7222205524d92c32bf5cf8974f8375b50",
+    "/Users/campshelor/repos/piano-clamp/reports/hpc/xml_expansion_audit/input/current_bach_manifest.csv": "a2e5a9a0da917605faeb514721cf0d25cb66a6ee2c452c88cd67badacf65df28",
+    "/Users/campshelor/repos/piano-clamp/reports/hpc/xml_expansion_audit/review/expanded_manifest.csv": "a30ff7540ca180044b737a2dc0fa0c063b9a8ccd0602ce5804a0b35196176fc8",
+    "/Users/campshelor/repos/piano-clamp/reports/hpc/xml_expansion_audit/review/decision.csv": "e9e5bc8e6d3a7e810727331eee327d039074dc2dec0213431499340d97124f72",
+    "/Users/campshelor/repos/piano-clamp/reports/hpc/xml_expansion_audit/input/usable_xml_scores.csv": "22cb17d71be55abb982b0d1e04a71916073cca973beffc82721f80e2433f1c3a",
+    "/Users/campshelor/repos/piano-clamp/reports/hpc/xml_expansion_audit/input/score_versions.csv": "29c3d9c21fdb21edfc52420d6f62b7f681f391b968e99a90e3ce0b3336a38c42",
+    "/Users/campshelor/repos/piano-clamp/reports/hpc/xml_expansion_analysis/tables/aligned_feature_embedding_units.csv": "25898caa94312b25c0c46fb3ac60c3d572202405a88930492cfc1195760876cc",
+    "/Users/campshelor/repos/piano-clamp/reports/hpc/artifact_inventory/embeddings_inventory.csv": "8beb1cbf1bcfbef0f09448d88a194c6f2cddc68dea9b3c65763b1de55e5fa0c4",
+    "/Users/campshelor/repos/piano-clamp/reports/research/asap_musicxml_audit/upstream_audit.json": "52f32861782498e262ecc3feeb98d69a9f8f51ae4538655a6d311a097091e4f1",
+    "/Users/campshelor/repos/piano-clamp/reports/research/asap_musicxml_audit/correspondence_pilot.json": "180a6e7fe846091a76875dea15ac53e34f4b6b7c75443394e974e3d6c1a77fbd",
+    "/Users/campshelor/repos/piano-clamp/reports/hpc/xml_expansion_analysis/tables/embedding_pc_scores.csv": "5f831d6f91d530754f7774798c8053d86065b879fe4bd015e2c1e58bfe4f5913"
+  },
+  "notes": [
+    "Unknown coverage is not evidence of missing artifacts.",
+    "Bundle-wide inventory counts cannot establish per-work coverage.",
+    "Aggregate features do not prove full passage-feature coverage.",
+    "Catalogues without required movement evidence remain separate work IDs."
+  ]
+}

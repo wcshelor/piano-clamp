@@ -1,0 +1,658 @@
+{
+  "scope": "upstream-only simulated passages; not HPC cache verification",
+  "revision": "afc815c75c42e83a79c03feb6da8a35e77d4c6b8",
+  "music21": "9.9.2",
+  "matcher": "unique-xml-window-pitched-events-ties-duration-v1-960",
+  "pin_manifest_sha256": "75f618d6bf368c08f1309a1244ca468f8ce902ce19eb1a332588a20342e4abb1",
+  "samples": [
+    {
+      "work": "Chopin/Ballades/1",
+      "midi_bar_start": 1,
+      "midi_bar_end": 4,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Ballades/1",
+      "midi_bar_start": 131,
+      "midi_bar_end": 134,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Ballades/1",
+      "midi_bar_start": 261,
+      "midi_bar_end": 264,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Ballades/1",
+      "midi_bar_start": 1,
+      "midi_bar_end": 8,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Ballades/1",
+      "midi_bar_start": 129,
+      "midi_bar_end": 136,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Ballades/1",
+      "midi_bar_start": 257,
+      "midi_bar_end": 264,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Ballades/1",
+      "midi_bar_start": 1,
+      "midi_bar_end": 16,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Ballades/1",
+      "midi_bar_start": 125,
+      "midi_bar_end": 140,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Ballades/1",
+      "midi_bar_start": 249,
+      "midi_bar_end": 264,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Barcarolle",
+      "midi_bar_start": 1,
+      "midi_bar_end": 4,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Barcarolle",
+      "midi_bar_start": 37,
+      "midi_bar_end": 40,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Barcarolle",
+      "midi_bar_start": 73,
+      "midi_bar_end": 76,
+      "status": "unverified",
+      "error": "In part (Piano), measure (76): Cannot convert inexpressible durations to MusicXML."
+    },
+    {
+      "work": "Chopin/Barcarolle",
+      "midi_bar_start": 1,
+      "midi_bar_end": 8,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Barcarolle",
+      "midi_bar_start": 35,
+      "midi_bar_end": 42,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Barcarolle",
+      "midi_bar_start": 69,
+      "midi_bar_end": 76,
+      "status": "unverified",
+      "error": "In part (Piano), measure (76): Cannot convert inexpressible durations to MusicXML."
+    },
+    {
+      "work": "Chopin/Barcarolle",
+      "midi_bar_start": 1,
+      "midi_bar_end": 16,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Barcarolle",
+      "midi_bar_start": 31,
+      "midi_bar_end": 46,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Barcarolle",
+      "midi_bar_start": 61,
+      "midi_bar_end": 76,
+      "status": "unverified",
+      "error": "In part (Piano), measure (76): Cannot convert inexpressible durations to MusicXML."
+    },
+    {
+      "work": "Chopin/Berceuse_op_57",
+      "midi_bar_start": 1,
+      "midi_bar_end": 4,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Berceuse_op_57",
+      "midi_bar_start": 25,
+      "midi_bar_end": 28,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Berceuse_op_57",
+      "midi_bar_start": 49,
+      "midi_bar_end": 52,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Berceuse_op_57",
+      "midi_bar_start": 1,
+      "midi_bar_end": 8,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Berceuse_op_57",
+      "midi_bar_start": 23,
+      "midi_bar_end": 30,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Berceuse_op_57",
+      "midi_bar_start": 45,
+      "midi_bar_end": 52,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Berceuse_op_57",
+      "midi_bar_start": 1,
+      "midi_bar_end": 16,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Berceuse_op_57",
+      "midi_bar_start": 19,
+      "midi_bar_end": 34,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Berceuse_op_57",
+      "midi_bar_start": 37,
+      "midi_bar_end": 52,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_10/10",
+      "midi_bar_start": 1,
+      "midi_bar_end": 4,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_10/10",
+      "midi_bar_start": 38,
+      "midi_bar_end": 41,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_10/10",
+      "midi_bar_start": 75,
+      "midi_bar_end": 78,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_10/10",
+      "midi_bar_start": 1,
+      "midi_bar_end": 8,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_10/10",
+      "midi_bar_start": 36,
+      "midi_bar_end": 43,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_10/10",
+      "midi_bar_start": 71,
+      "midi_bar_end": 78,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_10/10",
+      "midi_bar_start": 1,
+      "midi_bar_end": 16,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_10/10",
+      "midi_bar_start": 32,
+      "midi_bar_end": 47,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_10/10",
+      "midi_bar_start": 63,
+      "midi_bar_end": 78,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_10/5",
+      "midi_bar_start": 1,
+      "midi_bar_end": 4,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_10/5",
+      "midi_bar_start": 20,
+      "midi_bar_end": 23,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_10/5",
+      "midi_bar_start": 40,
+      "midi_bar_end": 43,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_10/5",
+      "midi_bar_start": 1,
+      "midi_bar_end": 8,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_10/5",
+      "midi_bar_start": 18,
+      "midi_bar_end": 25,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_10/5",
+      "midi_bar_start": 36,
+      "midi_bar_end": 43,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_10/5",
+      "midi_bar_start": 1,
+      "midi_bar_end": 16,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_10/5",
+      "midi_bar_start": 14,
+      "midi_bar_end": 29,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_10/5",
+      "midi_bar_start": 28,
+      "midi_bar_end": 43,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_10/8",
+      "midi_bar_start": 1,
+      "midi_bar_end": 4,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_10/8",
+      "midi_bar_start": 47,
+      "midi_bar_end": 50,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_10/8",
+      "midi_bar_start": 93,
+      "midi_bar_end": 96,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_10/8",
+      "midi_bar_start": 1,
+      "midi_bar_end": 8,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_10/8",
+      "midi_bar_start": 45,
+      "midi_bar_end": 52,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_10/8",
+      "midi_bar_start": 89,
+      "midi_bar_end": 96,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_10/8",
+      "midi_bar_start": 1,
+      "midi_bar_end": 16,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_10/8",
+      "midi_bar_start": 41,
+      "midi_bar_end": 56,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_10/8",
+      "midi_bar_start": 81,
+      "midi_bar_end": 96,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_25/1",
+      "midi_bar_start": 1,
+      "midi_bar_end": 4,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_25/1",
+      "midi_bar_start": 24,
+      "midi_bar_end": 27,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_25/1",
+      "midi_bar_start": 47,
+      "midi_bar_end": 50,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_25/1",
+      "midi_bar_start": 1,
+      "midi_bar_end": 8,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_25/1",
+      "midi_bar_start": 22,
+      "midi_bar_end": 29,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_25/1",
+      "midi_bar_start": 43,
+      "midi_bar_end": 50,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_25/1",
+      "midi_bar_start": 1,
+      "midi_bar_end": 16,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_25/1",
+      "midi_bar_start": 18,
+      "midi_bar_end": 33,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Etudes_op_25/1",
+      "midi_bar_start": 35,
+      "midi_bar_end": 50,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Polonaises/53",
+      "midi_bar_start": 1,
+      "midi_bar_end": 4,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Polonaises/53",
+      "midi_bar_start": 72,
+      "midi_bar_end": 75,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Polonaises/53",
+      "midi_bar_start": 144,
+      "midi_bar_end": 147,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Polonaises/53",
+      "midi_bar_start": 1,
+      "midi_bar_end": 8,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Polonaises/53",
+      "midi_bar_start": 70,
+      "midi_bar_end": 77,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Polonaises/53",
+      "midi_bar_start": 140,
+      "midi_bar_end": 147,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Polonaises/53",
+      "midi_bar_start": 1,
+      "midi_bar_end": 16,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Polonaises/53",
+      "midi_bar_start": 66,
+      "midi_bar_end": 81,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Polonaises/53",
+      "midi_bar_start": 132,
+      "midi_bar_end": 147,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Scherzos/31",
+      "midi_bar_start": 1,
+      "midi_bar_end": 4,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Scherzos/31",
+      "midi_bar_start": 291,
+      "midi_bar_end": 294,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Scherzos/31",
+      "midi_bar_start": 582,
+      "midi_bar_end": 585,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Scherzos/31",
+      "midi_bar_start": 1,
+      "midi_bar_end": 8,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Scherzos/31",
+      "midi_bar_start": 289,
+      "midi_bar_end": 296,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Scherzos/31",
+      "midi_bar_start": 578,
+      "midi_bar_end": 585,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Scherzos/31",
+      "midi_bar_start": 1,
+      "midi_bar_end": 16,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Scherzos/31",
+      "midi_bar_start": 285,
+      "midi_bar_end": 300,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    },
+    {
+      "work": "Chopin/Scherzos/31",
+      "midi_bar_start": 570,
+      "midi_bar_end": 585,
+      "status": "no_exact_xml_window",
+      "candidate_count": 0,
+      "candidate_ranges": "[]"
+    }
+  ],
+  "statuses": {
+    "no_exact_xml_window": 78,
+    "unverified": 3
+  }
+}
