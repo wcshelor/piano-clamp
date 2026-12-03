@@ -1,0 +1,189 @@
+# Example/reviewed source register for the CLaMP training-corpus musicology audit.
+# Copy to an ignored or reviewed location, inspect every entry, and change
+# approval_status to "approved" only after verifying source, terms, and artifact
+# identity. No source in this file is approved by default.
+
+sources:
+  - source_id: musicbert_million_midi
+    canonical_name: "Million MIDI Dataset (MusicBERT MMD)"
+    acronym: MMD
+    category: million_midi_musicbert
+    paper_reference: "Zeng et al. (2021), MusicBERT, ACL Findings 2021; 1,524,557 MIDI files after cleaning/deduplication."
+    source_url: "https://microsoft.github.io/muzic/musicbert/"
+    artifact_url: ""
+    artifact_name: ""
+    release: "paper-described corpus; no full public release verified"
+    format: "MIDI (source); OctupleMIDI processed model inputs are not the corpus"
+    published_size_bytes: null
+    published_sha256: ""
+    published_md5: ""
+    license: "Unknown/unverified; official page does not publish full corpus terms"
+    access_status: unavailable
+    artifact_scope: unknown
+    approval_status: unreviewed
+    requires_manual_approval: true
+    download_method: manual
+    supports_resume: false
+    notes: "Paper reports crawling, malformed/blank removal, and instrument-plus-pitch fingerprint deduplication. Official page instead documents LMD-full preparation and links checkpoints plus 'some processed datasets' via Google Drive; full MMD availability is not established."
+    evidence: "ACL paper section 3.4; official MusicBERT page; Google Drive folder contents not verified without access."
+
+  - source_id: lakh_midi_full
+    canonical_name: "Lakh MIDI Dataset (LMD-full)"
+    acronym: LMD-full
+    category: lakh_midi
+    paper_reference: "Raffel (2016); MusicBERT uses LMD-full after the same cleaning/deduplication, yielding 148,403 songs."
+    source_url: "https://colinraffel.com/projects/lmd/"
+    artifact_url: "http://hog.ee.columbia.edu/craffel/lmd/lmd_full.tar.gz"
+    artifact_name: "lmd_full.tar.gz"
+    release: "LMD v0.1, 176,581 unique MIDI files"
+    format: "tar.gz containing MIDI files"
+    published_size_bytes: 1768163879
+    published_sha256: "6fcfe2ac49ca08f3f214cec86ab138d4fc4dabcd7f27f491a838dae6db45a12b"
+    published_md5: "2536ce3fd2cede53ddaa264f731859ab"
+    license: "CC-BY 4.0"
+    access_status: verified_public
+    artifact_scope: full
+    approval_status: unreviewed
+    requires_manual_approval: false
+    download_method: direct_http
+    supports_resume: true
+    notes: "Checksums are recorded by MusPy's LMD metadata; verify against the downloaded bytes. LMD is not MusicBERT's Million-MIDI Dataset."
+    evidence: "Official LMD page; HEAD Content-Length 1768163879; MusPy dataset metadata."
+
+  - source_id: lakh_midi_matched
+    canonical_name: "Lakh MIDI Dataset (LMD-matched)"
+    acronym: LMD-matched
+    category: lakh_midi
+    paper_reference: "Raffel (2016)."
+    source_url: "https://colinraffel.com/projects/lmd/"
+    artifact_url: "http://hog.ee.columbia.edu/craffel/lmd/lmd_matched.tar.gz"
+    artifact_name: "lmd_matched.tar.gz"
+    release: "LMD v0.1, 45,129 matched files"
+    format: "tar.gz containing MIDI files"
+    published_size_bytes: 1407072670
+    published_sha256: ""
+    published_md5: ""
+    license: "CC-BY 4.0"
+    access_status: verified_public
+    artifact_scope: partial
+    approval_status: unreviewed
+    requires_manual_approval: false
+    download_method: direct_http
+    supports_resume: true
+    notes: "No published checksum found on the official page."
+    evidence: "Official LMD page; HEAD Content-Length 1407072670."
+
+  - source_id: webmt_full
+    canonical_name: "WebMusicText (WebMT)"
+    acronym: WebMT
+    category: webmt_full
+    paper_reference: "Wu et al. (2023), CLaMP, ISMIR 2023; 1,448,750 score-text pairs."
+    source_url: "https://ai-muzic.github.io/clamp/"
+    artifact_url: ""
+    artifact_name: ""
+    release: "not publicly released"
+    format: "MusicXML/LilyPond/ABC converted to ABC plus English text"
+    published_size_bytes: null
+    published_sha256: ""
+    published_md5: ""
+    license: "Unknown/restricted; no public release terms"
+    access_status: unavailable
+    artifact_scope: unknown
+    approval_status: unreviewed
+    requires_manual_approval: true
+    download_method: none
+    supports_resume: false
+    notes: "CLaMP 3 reports only 0.58 million ABC-text pairs from WebMT in curated M4-RAG. Full WebMT scores/text are not downloadable."
+    evidence: "CLaMP paper section 2.3; CLaMP 3 paper section 3."
+
+  - source_id: webmt_derived_m4_rag
+    canonical_name: "M4-RAG (WebMT/MMD-derived metadata)"
+    acronym: M4-RAG
+    category: webmt_derived
+    paper_reference: "Wu et al. (2025), CLaMP 3, ACL 2025; 2.31M music-text pairs."
+    source_url: "https://huggingface.co/datasets/sander-wood/m4-rag"
+    artifact_url: "https://huggingface.co/datasets/sander-wood/m4-rag"
+    artifact_name: "m4-rag"
+    release: "Hugging Face gated dataset, 16.1 GB total"
+    format: "JSON metadata; audio-text pairs only; symbolic-text pairs internal"
+    published_size_bytes: null
+    published_sha256: ""
+    published_md5: ""
+    license: "CC-BY-NC-ND 4.0; research use only"
+    access_status: gated_terms
+    artifact_scope: partial
+    approval_status: unreviewed
+    requires_manual_approval: true
+    download_method: huggingface_cli
+    supports_resume: false
+    notes: "HF access requires institutional email and manual review. Contains 0.75M symbolic-text pairs only as internal data, not publicly available. Do not describe as full WebMT."
+    evidence: "M4-RAG Hugging Face dataset card."
+
+  - source_id: wikimt_metadata
+    canonical_name: "WikiMusicText (WikiMT) metadata"
+    acronym: WikiMT
+    category: wikimt
+    paper_reference: "Wu et al. (2023), CLaMP; 1,010 lead sheets."
+    source_url: "https://huggingface.co/datasets/sander-wood/wikimusictext"
+    artifact_url: "https://huggingface.co/datasets/sander-wood/wikimusictext/resolve/main/wikimusictext.jsonl"
+    artifact_name: "wikimusictext.jsonl"
+    release: "Hugging Face public dataset, metadata-only JSONL"
+    format: "JSONL metadata (title, artist, genre, text); no ABC scores in this release"
+    published_size_bytes: 414908
+    published_sha256: "cb6e0e54783d05f6b888beb5067d529ac7e2dd896e40839dbe060fe0020afeeb"
+    published_md5: ""
+    license: "CC-BY-NC 4.0"
+    access_status: verified_public
+    artifact_scope: benchmark
+    approval_status: unreviewed
+    requires_manual_approval: false
+    download_method: direct_http
+    supports_resume: true
+    notes: "This release is text/metadata only. ABC leadsheets must be reconstructed from the separate Wikifonia MusicXML corpus, whose availability/terms are not verified here."
+    evidence: "Hugging Face dataset card and files; local checksum of wikimusictext.jsonl."
+
+  - source_id: wikimt_x_metadata
+    canonical_name: "WikiMT-X enhanced metadata"
+    acronym: WikiMT-X
+    category: wikimt
+    paper_reference: "Wu et al. (2025), CLaMP 3; 1,000 music triplets."
+    source_url: "https://huggingface.co/datasets/sander-wood/wikimt-x"
+    artifact_url: "https://huggingface.co/datasets/sander-wood/wikimt-x/resolve/main/wikimt-x-public.jsonl"
+    artifact_name: "wikimt-x-public.jsonl"
+    release: "Hugging Face public dataset, 3,875,173 bytes"
+    format: "JSONL with YouTube IDs, metadata, and ABC leadsheets"
+    published_size_bytes: 3875173
+    published_sha256: ""
+    published_md5: ""
+    license: "CC-BY-NC 4.0"
+    access_status: verified_public
+    artifact_scope: benchmark
+    approval_status: unreviewed
+    requires_manual_approval: false
+    download_method: direct_http
+    supports_resume: true
+    notes: "Public, but checksum not recorded here; verify after download."
+    evidence: "Hugging Face dataset card and file listing."
+
+  - source_id: metamidi_optional
+    canonical_name: "MetaMIDI Dataset"
+    acronym: MMD
+    category: metamidi_optional
+    paper_reference: "Ens and Pasquier (2021); 436,631 MIDI files."
+    source_url: "https://www.metacreation.net/projects/metamidi-dataset"
+    artifact_url: "https://zenodo.org/records/5142664"
+    artifact_name: "metamidi"
+    release: "Zenodo restricted record, 1.7 TB"
+    format: "MIDI files plus metadata TSV"
+    published_size_bytes: null
+    published_sha256: ""
+    published_md5: ""
+    license: "Research use only; no redistribution"
+    access_status: restricted_manual
+    artifact_scope: full
+    approval_status: unreviewed
+    requires_manual_approval: true
+    download_method: zenodo_form
+    supports_resume: false
+    notes: "Optional supplemental corpus only. Not MusicBERT's Million-MIDI Dataset. Zenodo access requires form and institutional details."
+    evidence: "MetaMIDI project page and Zenodo record."
